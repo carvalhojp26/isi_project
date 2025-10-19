@@ -1,0 +1,4002 @@
+{
+    "0": {
+        "id": "CLG0000",
+        "university": "University of Lisbon"
+    },
+    "1": {
+        "id": "CLG0001",
+        "university": "University of Porto"
+    },
+    "2": {
+        "id": "CLG0002",
+        "university": "University of Coimbra"
+    },
+    "3": {
+        "id": "CLG0003",
+        "university": "NOVA University Lisbon"
+    },
+    "4": {
+        "id": "CLG0004",
+        "university": "University of Minho"
+    },
+    "5": {
+        "id": "CLG0005",
+        "university": "University of Aveiro"
+    },
+    "6": {
+        "id": "CLG0006",
+        "university": "ISCTE - University Institute of Lisbon"
+    },
+    "7": {
+        "id": "CLG0007",
+        "university": "Catholic University of Portugal"
+    },
+    "8": {
+        "id": "CLG0008",
+        "university": "University of Algarve"
+    },
+    "9": {
+        "id": "CLG0009",
+        "university": "University of Evora"
+    },
+    "10": {
+        "id": "CLG0010",
+        "university": "Polytechnic Institute of Porto"
+    },
+    "11": {
+        "id": "CLG0011",
+        "university": "Polytechnic Institute of Lisbon"
+    },
+    "12": {
+        "id": "CLG0012",
+        "university": "University of Beira Interior"
+    },
+    "13": {
+        "id": "CLG0013",
+        "university": "Harvard University"
+    },
+    "14": {
+        "id": "CLG0014",
+        "university": "Stanford University"
+    },
+    "15": {
+        "id": "CLG0015",
+        "university": "MIT"
+    },
+    "16": {
+        "id": "CLG0016",
+        "university": "UC Berkeley"
+    },
+    "17": {
+        "id": "CLG0017",
+        "university": "Yale University"
+    },
+    "18": {
+        "id": "CLG0018",
+        "university": "Princeton University"
+    },
+    "19": {
+        "id": "CLG0019",
+        "university": "Columbia University"
+    },
+    "20": {
+        "id": "CLG0020",
+        "university": "University of Chicago"
+    },
+    "21": {
+        "id": "CLG0021",
+        "university": "UPenn"
+    },
+    "22": {
+        "id": "CLG0022",
+        "university": "Cornell University"
+    },
+    "23": {
+        "id": "CLG0023",
+        "university": "Duke University"
+    },
+    "24": {
+        "id": "CLG0024",
+        "university": "Northwestern University"
+    },
+    "25": {
+        "id": "CLG0025",
+        "university": "Johns Hopkins"
+    },
+    "26": {
+        "id": "CLG0026",
+        "university": "Caltech"
+    },
+    "27": {
+        "id": "CLG0027",
+        "university": "University of Michigan"
+    },
+    "28": {
+        "id": "CLG0028",
+        "university": "NYU"
+    },
+    "29": {
+        "id": "CLG0029",
+        "university": "UCLA"
+    },
+    "30": {
+        "id": "CLG0030",
+        "university": "UT Austin"
+    },
+    "31": {
+        "id": "CLG0031",
+        "university": "UW Madison"
+    },
+    "32": {
+        "id": "CLG0032",
+        "university": "UIUC"
+    },
+    "33": {
+        "id": "CLG0033",
+        "university": "Georgia Tech"
+    },
+    "34": {
+        "id": "CLG0034",
+        "university": "UW Seattle"
+    },
+    "35": {
+        "id": "CLG0035",
+        "university": "Carnegie Mellon"
+    },
+    "36": {
+        "id": "CLG0036",
+        "university": "Brown University"
+    },
+    "37": {
+        "id": "CLG0037",
+        "university": "Vanderbilt"
+    },
+    "38": {
+        "id": "CLG0038",
+        "university": "Rice University"
+    },
+    "39": {
+        "id": "CLG0039",
+        "university": "Emory University"
+    },
+    "40": {
+        "id": "CLG0040",
+        "university": "USC"
+    },
+    "41": {
+        "id": "CLG0041",
+        "university": "UNC Chapel Hill"
+    },
+    "42": {
+        "id": "CLG0042",
+        "university": "Boston University"
+    },
+    "43": {
+        "id": "CLG0043",
+        "university": "Dartmouth College"
+    },
+    "44": {
+        "id": "CLG0044",
+        "university": "UVA"
+    },
+    "45": {
+        "id": "CLG0045",
+        "university": "WashU St. Louis"
+    },
+    "46": {
+        "id": "CLG0046",
+        "university": "Georgetown"
+    },
+    "47": {
+        "id": "CLG0047",
+        "university": "University of Oxford"
+    },
+    "48": {
+        "id": "CLG0048",
+        "university": "University of Cambridge"
+    },
+    "49": {
+        "id": "CLG0049",
+        "university": "Imperial College London"
+    },
+    "50": {
+        "id": "CLG0050",
+        "university": "ETH Zurich"
+    },
+    "51": {
+        "id": "CLG0051",
+        "university": "University of Toronto"
+    },
+    "52": {
+        "id": "CLG0052",
+        "university": "McGill University"
+    },
+    "53": {
+        "id": "CLG0053",
+        "university": "University of Melbourne"
+    },
+    "54": {
+        "id": "CLG0054",
+        "university": "ANU"
+    },
+    "55": {
+        "id": "CLG0055",
+        "university": "University of Tokyo"
+    },
+    "56": {
+        "id": "CLG0056",
+        "university": "NUS"
+    },
+    "57": {
+        "id": "CLG0057",
+        "university": "Tsinghua University"
+    },
+    "58": {
+        "id": "CLG0058",
+        "university": "Peking University"
+    },
+    "59": {
+        "id": "CLG0059",
+        "university": "University of Hong Kong"
+    },
+    "60": {
+        "id": "CLG0060",
+        "university": "Seoul National University"
+    },
+    "61": {
+        "id": "CLG0061",
+        "university": "University of Amsterdam"
+    },
+    "62": {
+        "id": "CLG0062",
+        "university": "TU Munich"
+    },
+    "63": {
+        "id": "CLG0063",
+        "university": "Sorbonne University"
+    },
+    "64": {
+        "id": "CLG0064",
+        "university": "KU Leuven"
+    },
+    "65": {
+        "id": "CLG0065",
+        "university": "University of Copenhagen"
+    },
+    "66": {
+        "id": "CLG0066",
+        "university": "University of Manchester"
+    },
+    "67": {
+        "id": "CLG0067",
+        "university": "University of Edinburgh"
+    },
+    "68": {
+        "id": "CLG0068",
+        "university": "King's College London"
+    },
+    "69": {
+        "id": "CLG0069",
+        "university": "LSE"
+    },
+    "70": {
+        "id": "CLG0070",
+        "university": "UCL"
+    },
+    "71": {
+        "id": "CLG0071",
+        "university": "University of Sydney"
+    },
+    "72": {
+        "id": "CLG0072",
+        "university": "Monash University"
+    },
+    "73": {
+        "id": "CLG0073",
+        "university": "Moscow University"
+    },
+    "74": {
+        "id": "CLG0074",
+        "university": "Singapore Institute of Technology"
+    },
+    "75": {
+        "id": "CLG0075",
+        "university": "University of Seattle"
+    },
+    "76": {
+        "id": "CLG0076",
+        "university": "University of Nairobi"
+    },
+    "77": {
+        "id": "CLG0077",
+        "university": "Delhi University"
+    },
+    "78": {
+        "id": "CLG0078",
+        "university": "Florence University"
+    },
+    "79": {
+        "id": "CLG0079",
+        "university": "Copenhagen Institute of Technology"
+    },
+    "80": {
+        "id": "CLG0080",
+        "university": "Zurich National University"
+    },
+    "81": {
+        "id": "CLG0081",
+        "university": "Seville Technical University"
+    },
+    "82": {
+        "id": "CLG0082",
+        "university": "University of Chicago"
+    },
+    "83": {
+        "id": "CLG0083",
+        "university": "University of Lima"
+    },
+    "84": {
+        "id": "CLG0084",
+        "university": "Florence National University"
+    },
+    "85": {
+        "id": "CLG0085",
+        "university": "Florence Academy"
+    },
+    "86": {
+        "id": "CLG0086",
+        "university": "Stuttgart Technical University"
+    },
+    "87": {
+        "id": "CLG0087",
+        "university": "University of Tokyo"
+    },
+    "88": {
+        "id": "CLG0088",
+        "university": "Stockholm Academy"
+    },
+    "89": {
+        "id": "CLG0089",
+        "university": "Helsinki Institute of Technology"
+    },
+    "90": {
+        "id": "CLG0090",
+        "university": "University of Santiago"
+    },
+    "91": {
+        "id": "CLG0091",
+        "university": "New York College"
+    },
+    "92": {
+        "id": "CLG0092",
+        "university": "University of Valencia"
+    },
+    "93": {
+        "id": "CLG0093",
+        "university": "University of Stuttgart"
+    },
+    "94": {
+        "id": "CLG0094",
+        "university": "University of Cardiff"
+    },
+    "95": {
+        "id": "CLG0095",
+        "university": "University of Philadelphia"
+    },
+    "96": {
+        "id": "CLG0096",
+        "university": "Bucharest National University"
+    },
+    "97": {
+        "id": "CLG0097",
+        "university": "University of Delhi"
+    },
+    "98": {
+        "id": "CLG0098",
+        "university": "University of Johannesburg"
+    },
+    "99": {
+        "id": "CLG0099",
+        "university": "Bogota Polytechnic Institute"
+    },
+    "100": {
+        "id": "CLG0100",
+        "university": "Madrid Technical University"
+    },
+    "101": {
+        "id": "CLG0101",
+        "university": "University of Rio de Janeiro"
+    },
+    "102": {
+        "id": "CLG0102",
+        "university": "University of Mexico City"
+    },
+    "103": {
+        "id": "CLG0103",
+        "university": "University of Edinburgh"
+    },
+    "104": {
+        "id": "CLG0104",
+        "university": "Geneva School of Technology"
+    },
+    "105": {
+        "id": "CLG0105",
+        "university": "University of Ottawa"
+    },
+    "106": {
+        "id": "CLG0106",
+        "university": "University of Dhaka"
+    },
+    "107": {
+        "id": "CLG0107",
+        "university": "University of Florence"
+    },
+    "108": {
+        "id": "CLG0108",
+        "university": "University of Taipei"
+    },
+    "109": {
+        "id": "CLG0109",
+        "university": "University of Brisbane"
+    },
+    "110": {
+        "id": "CLG0110",
+        "university": "University of Budapest"
+    },
+    "111": {
+        "id": "CLG0111",
+        "university": "London State University"
+    },
+    "112": {
+        "id": "CLG0112",
+        "university": "Chicago Technical University"
+    },
+    "113": {
+        "id": "CLG0113",
+        "university": "Wellington Metropolitan University"
+    },
+    "114": {
+        "id": "CLG0114",
+        "university": "University of Hong Kong"
+    },
+    "115": {
+        "id": "CLG0115",
+        "university": "Nice Institute of Technology"
+    },
+    "116": {
+        "id": "CLG0116",
+        "university": "University of Toronto"
+    },
+    "117": {
+        "id": "CLG0117",
+        "university": "University of Edinburgh"
+    },
+    "118": {
+        "id": "CLG0118",
+        "university": "Houston State University"
+    },
+    "119": {
+        "id": "CLG0119",
+        "university": "Stuttgart Polytechnic Institute"
+    },
+    "120": {
+        "id": "CLG0120",
+        "university": "University of Quito"
+    },
+    "121": {
+        "id": "CLG0121",
+        "university": "Helsinki College"
+    },
+    "122": {
+        "id": "CLG0122",
+        "university": "Cologne School of Technology"
+    },
+    "123": {
+        "id": "CLG0123",
+        "university": "University of Kiev"
+    },
+    "124": {
+        "id": "CLG0124",
+        "university": "University of Montreal"
+    },
+    "125": {
+        "id": "CLG0125",
+        "university": "University of Buenos Aires"
+    },
+    "126": {
+        "id": "CLG0126",
+        "university": "Wellington State University"
+    },
+    "127": {
+        "id": "CLG0127",
+        "university": "Los Angeles Technical University"
+    },
+    "128": {
+        "id": "CLG0128",
+        "university": "University of Florence"
+    },
+    "129": {
+        "id": "CLG0129",
+        "university": "Rio de Janeiro University"
+    },
+    "130": {
+        "id": "CLG0130",
+        "university": "University of Ottawa"
+    },
+    "131": {
+        "id": "CLG0131",
+        "university": "Quito National University"
+    },
+    "132": {
+        "id": "CLG0132",
+        "university": "University of Naples"
+    },
+    "133": {
+        "id": "CLG0133",
+        "university": "University of Bologna"
+    },
+    "134": {
+        "id": "CLG0134",
+        "university": "Rome University"
+    },
+    "135": {
+        "id": "CLG0135",
+        "university": "Yokohama School of Technology"
+    },
+    "136": {
+        "id": "CLG0136",
+        "university": "Quito Institute of Technology"
+    },
+    "137": {
+        "id": "CLG0137",
+        "university": "Guadalajara Metropolitan University"
+    },
+    "138": {
+        "id": "CLG0138",
+        "university": "Rotterdam State University"
+    },
+    "139": {
+        "id": "CLG0139",
+        "university": "Bangalore Metropolitan University"
+    },
+    "140": {
+        "id": "CLG0140",
+        "university": "Singapore National University"
+    },
+    "141": {
+        "id": "CLG0141",
+        "university": "University of Venice"
+    },
+    "142": {
+        "id": "CLG0142",
+        "university": "University of Sydney"
+    },
+    "143": {
+        "id": "CLG0143",
+        "university": "Brisbane Polytechnic Institute"
+    },
+    "144": {
+        "id": "CLG0144",
+        "university": "University of Hanoi"
+    },
+    "145": {
+        "id": "CLG0145",
+        "university": "Buenos Aires College"
+    },
+    "146": {
+        "id": "CLG0146",
+        "university": "Seattle Metropolitan University"
+    },
+    "147": {
+        "id": "CLG0147",
+        "university": "University of Canberra"
+    },
+    "148": {
+        "id": "CLG0148",
+        "university": "University of Perth"
+    },
+    "149": {
+        "id": "CLG0149",
+        "university": "Tokyo Metropolitan University"
+    },
+    "150": {
+        "id": "CLG0150",
+        "university": "University of Singapore"
+    },
+    "151": {
+        "id": "CLG0151",
+        "university": "University of Stuttgart"
+    },
+    "152": {
+        "id": "CLG0152",
+        "university": "University of Manila"
+    },
+    "153": {
+        "id": "CLG0153",
+        "university": "University of Amsterdam"
+    },
+    "154": {
+        "id": "CLG0154",
+        "university": "Boston Metropolitan University"
+    },
+    "155": {
+        "id": "CLG0155",
+        "university": "University of Rio de Janeiro"
+    },
+    "156": {
+        "id": "CLG0156",
+        "university": "Hong Kong College"
+    },
+    "157": {
+        "id": "CLG0157",
+        "university": "University of Porto"
+    },
+    "158": {
+        "id": "CLG0158",
+        "university": "University of Tel Aviv"
+    },
+    "159": {
+        "id": "CLG0159",
+        "university": "Tallinn Technical University"
+    },
+    "160": {
+        "id": "CLG0160",
+        "university": "University of Florence"
+    },
+    "161": {
+        "id": "CLG0161",
+        "university": "Chicago Polytechnic Institute"
+    },
+    "162": {
+        "id": "CLG0162",
+        "university": "University of Johannesburg"
+    },
+    "163": {
+        "id": "CLG0163",
+        "university": "University of Naples"
+    },
+    "164": {
+        "id": "CLG0164",
+        "university": "Warsaw Polytechnic Institute"
+    },
+    "165": {
+        "id": "CLG0165",
+        "university": "University of Buenos Aires"
+    },
+    "166": {
+        "id": "CLG0166",
+        "university": "Istanbul National University"
+    },
+    "167": {
+        "id": "CLG0167",
+        "university": "University of Johannesburg"
+    },
+    "168": {
+        "id": "CLG0168",
+        "university": "Delhi College"
+    },
+    "169": {
+        "id": "CLG0169",
+        "university": "Canberra Metropolitan University"
+    },
+    "170": {
+        "id": "CLG0170",
+        "university": "University of Phoenix"
+    },
+    "171": {
+        "id": "CLG0171",
+        "university": "Bologna State University"
+    },
+    "172": {
+        "id": "CLG0172",
+        "university": "University of Bordeaux"
+    },
+    "173": {
+        "id": "CLG0173",
+        "university": "Manila Polytechnic Institute"
+    },
+    "174": {
+        "id": "CLG0174",
+        "university": "Salvador College"
+    },
+    "175": {
+        "id": "CLG0175",
+        "university": "University of Lyon"
+    },
+    "176": {
+        "id": "CLG0176",
+        "university": "University of Seattle"
+    },
+    "177": {
+        "id": "CLG0177",
+        "university": "University of Montreal"
+    },
+    "178": {
+        "id": "CLG0178",
+        "university": "Tel Aviv Polytechnic Institute"
+    },
+    "179": {
+        "id": "CLG0179",
+        "university": "University of Barcelona"
+    },
+    "180": {
+        "id": "CLG0180",
+        "university": "Vancouver Academy"
+    },
+    "181": {
+        "id": "CLG0181",
+        "university": "University of Gothenburg"
+    },
+    "182": {
+        "id": "CLG0182",
+        "university": "University of Naples"
+    },
+    "183": {
+        "id": "CLG0183",
+        "university": "University of Singapore"
+    },
+    "184": {
+        "id": "CLG0184",
+        "university": "Mexico City National University"
+    },
+    "185": {
+        "id": "CLG0185",
+        "university": "Edinburgh University"
+    },
+    "186": {
+        "id": "CLG0186",
+        "university": "University of Nairobi"
+    },
+    "187": {
+        "id": "CLG0187",
+        "university": "University of Malmo"
+    },
+    "188": {
+        "id": "CLG0188",
+        "university": "Ottawa College"
+    },
+    "189": {
+        "id": "CLG0189",
+        "university": "Warsaw State University"
+    },
+    "190": {
+        "id": "CLG0190",
+        "university": "University of Miami"
+    },
+    "191": {
+        "id": "CLG0191",
+        "university": "Edinburgh Institute of Technology"
+    },
+    "192": {
+        "id": "CLG0192",
+        "university": "University of Porto"
+    },
+    "193": {
+        "id": "CLG0193",
+        "university": "University of Lyon"
+    },
+    "194": {
+        "id": "CLG0194",
+        "university": "University of Florence"
+    },
+    "195": {
+        "id": "CLG0195",
+        "university": "Canberra Academy"
+    },
+    "196": {
+        "id": "CLG0196",
+        "university": "University of Stuttgart"
+    },
+    "197": {
+        "id": "CLG0197",
+        "university": "Madrid College"
+    },
+    "198": {
+        "id": "CLG0198",
+        "university": "University of Prague"
+    },
+    "199": {
+        "id": "CLG0199",
+        "university": "University of Malmo"
+    },
+    "200": {
+        "id": "CLG0200",
+        "university": "Ottawa College"
+    },
+    "201": {
+        "id": "CLG0201",
+        "university": "University of Seville"
+    },
+    "202": {
+        "id": "CLG0202",
+        "university": "University of Canberra"
+    },
+    "203": {
+        "id": "CLG0203",
+        "university": "University of Moscow"
+    },
+    "204": {
+        "id": "CLG0204",
+        "university": "University of San Francisco"
+    },
+    "205": {
+        "id": "CLG0205",
+        "university": "Philadelphia Polytechnic Institute"
+    },
+    "206": {
+        "id": "CLG0206",
+        "university": "University of Cardiff"
+    },
+    "207": {
+        "id": "CLG0207",
+        "university": "University of Tokyo"
+    },
+    "208": {
+        "id": "CLG0208",
+        "university": "Montreal Institute of Technology"
+    },
+    "209": {
+        "id": "CLG0209",
+        "university": "University of Gothenburg"
+    },
+    "210": {
+        "id": "CLG0210",
+        "university": "University of Guadalajara"
+    },
+    "211": {
+        "id": "CLG0211",
+        "university": "University of Hong Kong"
+    },
+    "212": {
+        "id": "CLG0212",
+        "university": "Valencia College"
+    },
+    "213": {
+        "id": "CLG0213",
+        "university": "Perth Metropolitan University"
+    },
+    "214": {
+        "id": "CLG0214",
+        "university": "Barcelona College"
+    },
+    "215": {
+        "id": "CLG0215",
+        "university": "St. Petersburg College"
+    },
+    "216": {
+        "id": "CLG0216",
+        "university": "University of Munich"
+    },
+    "217": {
+        "id": "CLG0217",
+        "university": "Tallinn State University"
+    },
+    "218": {
+        "id": "CLG0218",
+        "university": "Seattle State University"
+    },
+    "219": {
+        "id": "CLG0219",
+        "university": "Warsaw Academy"
+    },
+    "220": {
+        "id": "CLG0220",
+        "university": "University of Kiev"
+    },
+    "221": {
+        "id": "CLG0221",
+        "university": "Athens National University"
+    },
+    "222": {
+        "id": "CLG0222",
+        "university": "Bordeaux Polytechnic Institute"
+    },
+    "223": {
+        "id": "CLG0223",
+        "university": "University of Ottawa"
+    },
+    "224": {
+        "id": "CLG0224",
+        "university": "University of Gothenburg"
+    },
+    "225": {
+        "id": "CLG0225",
+        "university": "University of Warsaw"
+    },
+    "226": {
+        "id": "CLG0226",
+        "university": "Stuttgart Academy"
+    },
+    "227": {
+        "id": "CLG0227",
+        "university": "Vancouver Metropolitan University"
+    },
+    "228": {
+        "id": "CLG0228",
+        "university": "University of Monterrey"
+    },
+    "229": {
+        "id": "CLG0229",
+        "university": "University of St. Petersburg"
+    },
+    "230": {
+        "id": "CLG0230",
+        "university": "Bologna Academy"
+    },
+    "231": {
+        "id": "CLG0231",
+        "university": "University of Houston"
+    },
+    "232": {
+        "id": "CLG0232",
+        "university": "Florence Institute of Technology"
+    },
+    "233": {
+        "id": "CLG0233",
+        "university": "University of Copenhagen"
+    },
+    "234": {
+        "id": "CLG0234",
+        "university": "University of Rome"
+    },
+    "235": {
+        "id": "CLG0235",
+        "university": "Athens Academy"
+    },
+    "236": {
+        "id": "CLG0236",
+        "university": "University of Rio de Janeiro"
+    },
+    "237": {
+        "id": "CLG0237",
+        "university": "Yokohama National University"
+    },
+    "238": {
+        "id": "CLG0238",
+        "university": "University of Hong Kong"
+    },
+    "239": {
+        "id": "CLG0239",
+        "university": "University of Prague"
+    },
+    "240": {
+        "id": "CLG0240",
+        "university": "University of Porto"
+    },
+    "241": {
+        "id": "CLG0241",
+        "university": "University of Shanghai"
+    },
+    "242": {
+        "id": "CLG0242",
+        "university": "Florence College"
+    },
+    "243": {
+        "id": "CLG0243",
+        "university": "New York Polytechnic Institute"
+    },
+    "244": {
+        "id": "CLG0244",
+        "university": "University of Philadelphia"
+    },
+    "245": {
+        "id": "CLG0245",
+        "university": "Buenos Aires Academy"
+    },
+    "246": {
+        "id": "CLG0246",
+        "university": "Rio de Janeiro Academy"
+    },
+    "247": {
+        "id": "CLG0247",
+        "university": "Monterrey Polytechnic Institute"
+    },
+    "248": {
+        "id": "CLG0248",
+        "university": "Stuttgart Institute of Technology"
+    },
+    "249": {
+        "id": "CLG0249",
+        "university": "Florence Metropolitan University"
+    },
+    "250": {
+        "id": "CLG0250",
+        "university": "Brussels Academy"
+    },
+    "251": {
+        "id": "CLG0251",
+        "university": "Quito Institute of Technology"
+    },
+    "252": {
+        "id": "CLG0252",
+        "university": "Philadelphia Polytechnic Institute"
+    },
+    "253": {
+        "id": "CLG0253",
+        "university": "Vienna Metropolitan University"
+    },
+    "254": {
+        "id": "CLG0254",
+        "university": "Barcelona Academy"
+    },
+    "255": {
+        "id": "CLG0255",
+        "university": "Johannesburg National University"
+    },
+    "256": {
+        "id": "CLG0256",
+        "university": "Nice University"
+    },
+    "257": {
+        "id": "CLG0257",
+        "university": "Istanbul National University"
+    },
+    "258": {
+        "id": "CLG0258",
+        "university": "University of Chicago"
+    },
+    "259": {
+        "id": "CLG0259",
+        "university": "Valencia Technical University"
+    },
+    "260": {
+        "id": "CLG0260",
+        "university": "University of Barcelona"
+    },
+    "261": {
+        "id": "CLG0261",
+        "university": "Denver School of Technology"
+    },
+    "262": {
+        "id": "CLG0262",
+        "university": "University of Osaka"
+    },
+    "263": {
+        "id": "CLG0263",
+        "university": "University of Prague"
+    },
+    "264": {
+        "id": "CLG0264",
+        "university": "San Francisco School of Technology"
+    },
+    "265": {
+        "id": "CLG0265",
+        "university": "University of Lima"
+    },
+    "266": {
+        "id": "CLG0266",
+        "university": "University of Dallas"
+    },
+    "267": {
+        "id": "CLG0267",
+        "university": "University of Casablanca"
+    },
+    "268": {
+        "id": "CLG0268",
+        "university": "University of Singapore"
+    },
+    "269": {
+        "id": "CLG0269",
+        "university": "University of Mexico City"
+    },
+    "270": {
+        "id": "CLG0270",
+        "university": "Copenhagen Technical University"
+    },
+    "271": {
+        "id": "CLG0271",
+        "university": "University of Dublin"
+    },
+    "272": {
+        "id": "CLG0272",
+        "university": "Mexico City Metropolitan University"
+    },
+    "273": {
+        "id": "CLG0273",
+        "university": "Bangkok Polytechnic Institute"
+    },
+    "274": {
+        "id": "CLG0274",
+        "university": "University of Bangkok"
+    },
+    "275": {
+        "id": "CLG0275",
+        "university": "Edinburgh Technical University"
+    },
+    "276": {
+        "id": "CLG0276",
+        "university": "University of Helsinki"
+    },
+    "277": {
+        "id": "CLG0277",
+        "university": "Dallas State University"
+    },
+    "278": {
+        "id": "CLG0278",
+        "university": "Seattle School of Technology"
+    },
+    "279": {
+        "id": "CLG0279",
+        "university": "Valencia Polytechnic Institute"
+    },
+    "280": {
+        "id": "CLG0280",
+        "university": "University of Lima"
+    },
+    "281": {
+        "id": "CLG0281",
+        "university": "Seattle College"
+    },
+    "282": {
+        "id": "CLG0282",
+        "university": "University of Rome"
+    },
+    "283": {
+        "id": "CLG0283",
+        "university": "Canberra Academy"
+    },
+    "284": {
+        "id": "CLG0284",
+        "university": "Naples Institute of Technology"
+    },
+    "285": {
+        "id": "CLG0285",
+        "university": "University of Miami"
+    },
+    "286": {
+        "id": "CLG0286",
+        "university": "Dresden Academy"
+    },
+    "287": {
+        "id": "CLG0287",
+        "university": "University of Miami"
+    },
+    "288": {
+        "id": "CLG0288",
+        "university": "Brussels Technical University"
+    },
+    "289": {
+        "id": "CLG0289",
+        "university": "Moscow School of Technology"
+    },
+    "290": {
+        "id": "CLG0290",
+        "university": "Philadelphia Metropolitan University"
+    },
+    "291": {
+        "id": "CLG0291",
+        "university": "University of Barcelona"
+    },
+    "292": {
+        "id": "CLG0292",
+        "university": "Johannesburg School of Technology"
+    },
+    "293": {
+        "id": "CLG0293",
+        "university": "University of Singapore"
+    },
+    "294": {
+        "id": "CLG0294",
+        "university": "Monterrey State University"
+    },
+    "295": {
+        "id": "CLG0295",
+        "university": "Malmo Academy"
+    },
+    "296": {
+        "id": "CLG0296",
+        "university": "University of Frankfurt"
+    },
+    "297": {
+        "id": "CLG0297",
+        "university": "University of Copenhagen"
+    },
+    "298": {
+        "id": "CLG0298",
+        "university": "Barcelona Technical University"
+    },
+    "299": {
+        "id": "CLG0299",
+        "university": "Nairobi State University"
+    },
+    "300": {
+        "id": "CLG0300",
+        "university": "Canberra University"
+    },
+    "301": {
+        "id": "CLG0301",
+        "university": "University of Madrid"
+    },
+    "302": {
+        "id": "CLG0302",
+        "university": "Johannesburg Polytechnic Institute"
+    },
+    "303": {
+        "id": "CLG0303",
+        "university": "Brussels State University"
+    },
+    "304": {
+        "id": "CLG0304",
+        "university": "Geneva State University"
+    },
+    "305": {
+        "id": "CLG0305",
+        "university": "University of Bologna"
+    },
+    "306": {
+        "id": "CLG0306",
+        "university": "Perth State University"
+    },
+    "307": {
+        "id": "CLG0307",
+        "university": "Cardiff State University"
+    },
+    "308": {
+        "id": "CLG0308",
+        "university": "University of Warsaw"
+    },
+    "309": {
+        "id": "CLG0309",
+        "university": "University of Johannesburg"
+    },
+    "310": {
+        "id": "CLG0310",
+        "university": "University of Valencia"
+    },
+    "311": {
+        "id": "CLG0311",
+        "university": "Shanghai Technical University"
+    },
+    "312": {
+        "id": "CLG0312",
+        "university": "Perth University"
+    },
+    "313": {
+        "id": "CLG0313",
+        "university": "University of Seoul"
+    },
+    "314": {
+        "id": "CLG0314",
+        "university": "University of Taipei"
+    },
+    "315": {
+        "id": "CLG0315",
+        "university": "Jerusalem Polytechnic Institute"
+    },
+    "316": {
+        "id": "CLG0316",
+        "university": "University of Denver"
+    },
+    "317": {
+        "id": "CLG0317",
+        "university": "University of Rotterdam"
+    },
+    "318": {
+        "id": "CLG0318",
+        "university": "University of Naples"
+    },
+    "319": {
+        "id": "CLG0319",
+        "university": "Nairobi National University"
+    },
+    "320": {
+        "id": "CLG0320",
+        "university": "Karachi Metropolitan University"
+    },
+    "321": {
+        "id": "CLG0321",
+        "university": "Venice Technical University"
+    },
+    "322": {
+        "id": "CLG0322",
+        "university": "Geneva Metropolitan University"
+    },
+    "323": {
+        "id": "CLG0323",
+        "university": "University of São Paulo"
+    },
+    "324": {
+        "id": "CLG0324",
+        "university": "Rome State University"
+    },
+    "325": {
+        "id": "CLG0325",
+        "university": "University of Johannesburg"
+    },
+    "326": {
+        "id": "CLG0326",
+        "university": "Malmo School of Technology"
+    },
+    "327": {
+        "id": "CLG0327",
+        "university": "Manila Metropolitan University"
+    },
+    "328": {
+        "id": "CLG0328",
+        "university": "Oslo Academy"
+    },
+    "329": {
+        "id": "CLG0329",
+        "university": "University of Melbourne"
+    },
+    "330": {
+        "id": "CLG0330",
+        "university": "Lisbon Metropolitan University"
+    },
+    "331": {
+        "id": "CLG0331",
+        "university": "University of Gothenburg"
+    },
+    "332": {
+        "id": "CLG0332",
+        "university": "University of Lyon"
+    },
+    "333": {
+        "id": "CLG0333",
+        "university": "University of Hong Kong"
+    },
+    "334": {
+        "id": "CLG0334",
+        "university": "University of Seville"
+    },
+    "335": {
+        "id": "CLG0335",
+        "university": "University of Zurich"
+    },
+    "336": {
+        "id": "CLG0336",
+        "university": "University of Berlin"
+    },
+    "337": {
+        "id": "CLG0337",
+        "university": "University of Cardiff"
+    },
+    "338": {
+        "id": "CLG0338",
+        "university": "Wellington Polytechnic Institute"
+    },
+    "339": {
+        "id": "CLG0339",
+        "university": "Brussels Technical University"
+    },
+    "340": {
+        "id": "CLG0340",
+        "university": "University of Miami"
+    },
+    "341": {
+        "id": "CLG0341",
+        "university": "Gothenburg University"
+    },
+    "342": {
+        "id": "CLG0342",
+        "university": "University of Cardiff"
+    },
+    "343": {
+        "id": "CLG0343",
+        "university": "Houston College"
+    },
+    "344": {
+        "id": "CLG0344",
+        "university": "University of Casablanca"
+    },
+    "345": {
+        "id": "CLG0345",
+        "university": "Porto College"
+    },
+    "346": {
+        "id": "CLG0346",
+        "university": "Wellington College"
+    },
+    "347": {
+        "id": "CLG0347",
+        "university": "University of Nice"
+    },
+    "348": {
+        "id": "CLG0348",
+        "university": "University of Bogota"
+    },
+    "349": {
+        "id": "CLG0349",
+        "university": "Barcelona State University"
+    },
+    "350": {
+        "id": "CLG0350",
+        "university": "University of Zurich"
+    },
+    "351": {
+        "id": "CLG0351",
+        "university": "University of Budapest"
+    },
+    "352": {
+        "id": "CLG0352",
+        "university": "University of Sydney"
+    },
+    "353": {
+        "id": "CLG0353",
+        "university": "Denver Technical University"
+    },
+    "354": {
+        "id": "CLG0354",
+        "university": "Houston University"
+    },
+    "355": {
+        "id": "CLG0355",
+        "university": "Nairobi Metropolitan University"
+    },
+    "356": {
+        "id": "CLG0356",
+        "university": "Taipei College"
+    },
+    "357": {
+        "id": "CLG0357",
+        "university": "Barcelona Metropolitan University"
+    },
+    "358": {
+        "id": "CLG0358",
+        "university": "University of Toronto"
+    },
+    "359": {
+        "id": "CLG0359",
+        "university": "Prague School of Technology"
+    },
+    "360": {
+        "id": "CLG0360",
+        "university": "University of Helsinki"
+    },
+    "361": {
+        "id": "CLG0361",
+        "university": "University of Naples"
+    },
+    "362": {
+        "id": "CLG0362",
+        "university": "University of Santiago"
+    },
+    "363": {
+        "id": "CLG0363",
+        "university": "University of Helsinki"
+    },
+    "364": {
+        "id": "CLG0364",
+        "university": "University of Houston"
+    },
+    "365": {
+        "id": "CLG0365",
+        "university": "University of Hong Kong"
+    },
+    "366": {
+        "id": "CLG0366",
+        "university": "Edinburgh College"
+    },
+    "367": {
+        "id": "CLG0367",
+        "university": "San Diego College"
+    },
+    "368": {
+        "id": "CLG0368",
+        "university": "Valencia Technical University"
+    },
+    "369": {
+        "id": "CLG0369",
+        "university": "University of Manila"
+    },
+    "370": {
+        "id": "CLG0370",
+        "university": "Brisbane National University"
+    },
+    "371": {
+        "id": "CLG0371",
+        "university": "Prague Polytechnic Institute"
+    },
+    "372": {
+        "id": "CLG0372",
+        "university": "Naples College"
+    },
+    "373": {
+        "id": "CLG0373",
+        "university": "Berlin Polytechnic Institute"
+    },
+    "374": {
+        "id": "CLG0374",
+        "university": "University of Seoul"
+    },
+    "375": {
+        "id": "CLG0375",
+        "university": "University of Lima"
+    },
+    "376": {
+        "id": "CLG0376",
+        "university": "Wellington Academy"
+    },
+    "377": {
+        "id": "CLG0377",
+        "university": "Mumbai Academy"
+    },
+    "378": {
+        "id": "CLG0378",
+        "university": "University of San Diego"
+    },
+    "379": {
+        "id": "CLG0379",
+        "university": "Yokohama University"
+    },
+    "380": {
+        "id": "CLG0380",
+        "university": "University of Rotterdam"
+    },
+    "381": {
+        "id": "CLG0381",
+        "university": "University of New York"
+    },
+    "382": {
+        "id": "CLG0382",
+        "university": "University of San Diego"
+    },
+    "383": {
+        "id": "CLG0383",
+        "university": "Geneva Polytechnic Institute"
+    },
+    "384": {
+        "id": "CLG0384",
+        "university": "University of Tallinn"
+    },
+    "385": {
+        "id": "CLG0385",
+        "university": "Cologne University"
+    },
+    "386": {
+        "id": "CLG0386",
+        "university": "Dresden Technical University"
+    },
+    "387": {
+        "id": "CLG0387",
+        "university": "University of Toronto"
+    },
+    "388": {
+        "id": "CLG0388",
+        "university": "University of Cologne"
+    },
+    "389": {
+        "id": "CLG0389",
+        "university": "University of Stockholm"
+    },
+    "390": {
+        "id": "CLG0390",
+        "university": "Tel Aviv Metropolitan University"
+    },
+    "391": {
+        "id": "CLG0391",
+        "university": "Rio de Janeiro Academy"
+    },
+    "392": {
+        "id": "CLG0392",
+        "university": "University of Seville"
+    },
+    "393": {
+        "id": "CLG0393",
+        "university": "University of Dubai"
+    },
+    "394": {
+        "id": "CLG0394",
+        "university": "University of Cairo"
+    },
+    "395": {
+        "id": "CLG0395",
+        "university": "University of Monterrey"
+    },
+    "396": {
+        "id": "CLG0396",
+        "university": "University of Chicago"
+    },
+    "397": {
+        "id": "CLG0397",
+        "university": "University of Berlin"
+    },
+    "398": {
+        "id": "CLG0398",
+        "university": "University of Warsaw"
+    },
+    "399": {
+        "id": "CLG0399",
+        "university": "University of Cracow"
+    },
+    "400": {
+        "id": "CLG0400",
+        "university": "Frankfurt Academy"
+    },
+    "401": {
+        "id": "CLG0401",
+        "university": "University of Seoul"
+    },
+    "402": {
+        "id": "CLG0402",
+        "university": "University of Dhaka"
+    },
+    "403": {
+        "id": "CLG0403",
+        "university": "Phoenix Metropolitan University"
+    },
+    "404": {
+        "id": "CLG0404",
+        "university": "University of Marseille"
+    },
+    "405": {
+        "id": "CLG0405",
+        "university": "Amsterdam State University"
+    },
+    "406": {
+        "id": "CLG0406",
+        "university": "University of Bordeaux"
+    },
+    "407": {
+        "id": "CLG0407",
+        "university": "Canberra National University"
+    },
+    "408": {
+        "id": "CLG0408",
+        "university": "University of Seville"
+    },
+    "409": {
+        "id": "CLG0409",
+        "university": "Buenos Aires Institute of Technology"
+    },
+    "410": {
+        "id": "CLG0410",
+        "university": "Santiago Institute of Technology"
+    },
+    "411": {
+        "id": "CLG0411",
+        "university": "University of Nice"
+    },
+    "412": {
+        "id": "CLG0412",
+        "university": "Brisbane Academy"
+    },
+    "413": {
+        "id": "CLG0413",
+        "university": "Shanghai State University"
+    },
+    "414": {
+        "id": "CLG0414",
+        "university": "Havana Polytechnic Institute"
+    },
+    "415": {
+        "id": "CLG0415",
+        "university": "University of New York"
+    },
+    "416": {
+        "id": "CLG0416",
+        "university": "University of Amsterdam"
+    },
+    "417": {
+        "id": "CLG0417",
+        "university": "Chicago State University"
+    },
+    "418": {
+        "id": "CLG0418",
+        "university": "Stockholm Technical University"
+    },
+    "419": {
+        "id": "CLG0419",
+        "university": "Amsterdam Metropolitan University"
+    },
+    "420": {
+        "id": "CLG0420",
+        "university": "University of Philadelphia"
+    },
+    "421": {
+        "id": "CLG0421",
+        "university": "Miami School of Technology"
+    },
+    "422": {
+        "id": "CLG0422",
+        "university": "Boston School of Technology"
+    },
+    "423": {
+        "id": "CLG0423",
+        "university": "Perth Technical University"
+    },
+    "424": {
+        "id": "CLG0424",
+        "university": "University of Barcelona"
+    },
+    "425": {
+        "id": "CLG0425",
+        "university": "Denver Metropolitan University"
+    },
+    "426": {
+        "id": "CLG0426",
+        "university": "University of Prague"
+    },
+    "427": {
+        "id": "CLG0427",
+        "university": "University of Ottawa"
+    },
+    "428": {
+        "id": "CLG0428",
+        "university": "University of Brussels"
+    },
+    "429": {
+        "id": "CLG0429",
+        "university": "University of Madrid"
+    },
+    "430": {
+        "id": "CLG0430",
+        "university": "University of Florence"
+    },
+    "431": {
+        "id": "CLG0431",
+        "university": "Copenhagen College"
+    },
+    "432": {
+        "id": "CLG0432",
+        "university": "University of Mumbai"
+    },
+    "433": {
+        "id": "CLG0433",
+        "university": "Ottawa Academy"
+    },
+    "434": {
+        "id": "CLG0434",
+        "university": "Edinburgh Academy"
+    },
+    "435": {
+        "id": "CLG0435",
+        "university": "Florence Polytechnic Institute"
+    },
+    "436": {
+        "id": "CLG0436",
+        "university": "University of Nice"
+    },
+    "437": {
+        "id": "CLG0437",
+        "university": "University of Cairo"
+    },
+    "438": {
+        "id": "CLG0438",
+        "university": "Casablanca Metropolitan University"
+    },
+    "439": {
+        "id": "CLG0439",
+        "university": "University of Malmo"
+    },
+    "440": {
+        "id": "CLG0440",
+        "university": "University of Tallinn"
+    },
+    "441": {
+        "id": "CLG0441",
+        "university": "University of Rome"
+    },
+    "442": {
+        "id": "CLG0442",
+        "university": "Brussels Metropolitan University"
+    },
+    "443": {
+        "id": "CLG0443",
+        "university": "Vancouver University"
+    },
+    "444": {
+        "id": "CLG0444",
+        "university": "University of Dresden"
+    },
+    "445": {
+        "id": "CLG0445",
+        "university": "University of Bangalore"
+    },
+    "446": {
+        "id": "CLG0446",
+        "university": "Bordeaux Metropolitan University"
+    },
+    "447": {
+        "id": "CLG0447",
+        "university": "University of Bogota"
+    },
+    "448": {
+        "id": "CLG0448",
+        "university": "Havana National University"
+    },
+    "449": {
+        "id": "CLG0449",
+        "university": "Oslo University"
+    },
+    "450": {
+        "id": "CLG0450",
+        "university": "University of Frankfurt"
+    },
+    "451": {
+        "id": "CLG0451",
+        "university": "University of Athens"
+    },
+    "452": {
+        "id": "CLG0452",
+        "university": "Cologne Metropolitan University"
+    },
+    "453": {
+        "id": "CLG0453",
+        "university": "University of Zurich"
+    },
+    "454": {
+        "id": "CLG0454",
+        "university": "Zagreb University"
+    },
+    "455": {
+        "id": "CLG0455",
+        "university": "London Metropolitan University"
+    },
+    "456": {
+        "id": "CLG0456",
+        "university": "University of Gothenburg"
+    },
+    "457": {
+        "id": "CLG0457",
+        "university": "University of Istanbul"
+    },
+    "458": {
+        "id": "CLG0458",
+        "university": "University of Lisbon"
+    },
+    "459": {
+        "id": "CLG0459",
+        "university": "University of Oslo"
+    },
+    "460": {
+        "id": "CLG0460",
+        "university": "University of Geneva"
+    },
+    "461": {
+        "id": "CLG0461",
+        "university": "Chicago School of Technology"
+    },
+    "462": {
+        "id": "CLG0462",
+        "university": "Karachi State University"
+    },
+    "463": {
+        "id": "CLG0463",
+        "university": "San Diego University"
+    },
+    "464": {
+        "id": "CLG0464",
+        "university": "University of Tallinn"
+    },
+    "465": {
+        "id": "CLG0465",
+        "university": "Barcelona Academy"
+    },
+    "466": {
+        "id": "CLG0466",
+        "university": "University of Cambridge"
+    },
+    "467": {
+        "id": "CLG0467",
+        "university": "Warsaw School of Technology"
+    },
+    "468": {
+        "id": "CLG0468",
+        "university": "Zagreb Metropolitan University"
+    },
+    "469": {
+        "id": "CLG0469",
+        "university": "University of Melbourne"
+    },
+    "470": {
+        "id": "CLG0470",
+        "university": "Canberra College"
+    },
+    "471": {
+        "id": "CLG0471",
+        "university": "University of Helsinki"
+    },
+    "472": {
+        "id": "CLG0472",
+        "university": "University of Hamburg"
+    },
+    "473": {
+        "id": "CLG0473",
+        "university": "Guadalajara College"
+    },
+    "474": {
+        "id": "CLG0474",
+        "university": "San Francisco Institute of Technology"
+    },
+    "475": {
+        "id": "CLG0475",
+        "university": "Lyon Academy"
+    },
+    "476": {
+        "id": "CLG0476",
+        "university": "San Francisco College"
+    },
+    "477": {
+        "id": "CLG0477",
+        "university": "University of Delhi"
+    },
+    "478": {
+        "id": "CLG0478",
+        "university": "Ottawa Metropolitan University"
+    },
+    "479": {
+        "id": "CLG0479",
+        "university": "Warsaw Institute of Technology"
+    },
+    "480": {
+        "id": "CLG0480",
+        "university": "University of Marseille"
+    },
+    "481": {
+        "id": "CLG0481",
+        "university": "University of Hong Kong"
+    },
+    "482": {
+        "id": "CLG0482",
+        "university": "University of Bordeaux"
+    },
+    "483": {
+        "id": "CLG0483",
+        "university": "University of Johannesburg"
+    },
+    "484": {
+        "id": "CLG0484",
+        "university": "University of Oslo"
+    },
+    "485": {
+        "id": "CLG0485",
+        "university": "Osaka Technical University"
+    },
+    "486": {
+        "id": "CLG0486",
+        "university": "University of Amsterdam"
+    },
+    "487": {
+        "id": "CLG0487",
+        "university": "Mumbai Institute of Technology"
+    },
+    "488": {
+        "id": "CLG0488",
+        "university": "University of Mexico City"
+    },
+    "489": {
+        "id": "CLG0489",
+        "university": "Porto School of Technology"
+    },
+    "490": {
+        "id": "CLG0490",
+        "university": "Hanoi College"
+    },
+    "491": {
+        "id": "CLG0491",
+        "university": "Singapore School of Technology"
+    },
+    "492": {
+        "id": "CLG0492",
+        "university": "Helsinki State University"
+    },
+    "493": {
+        "id": "CLG0493",
+        "university": "Bogota School of Technology"
+    },
+    "494": {
+        "id": "CLG0494",
+        "university": "São Paulo Polytechnic Institute"
+    },
+    "495": {
+        "id": "CLG0495",
+        "university": "University of Dubai"
+    },
+    "496": {
+        "id": "CLG0496",
+        "university": "Düsseldorf College"
+    },
+    "497": {
+        "id": "CLG0497",
+        "university": "Lyon Polytechnic Institute"
+    },
+    "498": {
+        "id": "CLG0498",
+        "university": "Malmo Technical University"
+    },
+    "499": {
+        "id": "CLG0499",
+        "university": "University of Milan"
+    },
+    "500": {
+        "id": "CLG0500",
+        "university": "University of Rome"
+    },
+    "501": {
+        "id": "CLG0501",
+        "university": "Manila Technical University"
+    },
+    "502": {
+        "id": "CLG0502",
+        "university": "Hong Kong Polytechnic Institute"
+    },
+    "503": {
+        "id": "CLG0503",
+        "university": "Seville Academy"
+    },
+    "504": {
+        "id": "CLG0504",
+        "university": "University of Stuttgart"
+    },
+    "505": {
+        "id": "CLG0505",
+        "university": "University of Bologna"
+    },
+    "506": {
+        "id": "CLG0506",
+        "university": "Mumbai National University"
+    },
+    "507": {
+        "id": "CLG0507",
+        "university": "University of Moscow"
+    },
+    "508": {
+        "id": "CLG0508",
+        "university": "University of Melbourne"
+    },
+    "509": {
+        "id": "CLG0509",
+        "university": "Hamburg Academy"
+    },
+    "510": {
+        "id": "CLG0510",
+        "university": "University of Stuttgart"
+    },
+    "511": {
+        "id": "CLG0511",
+        "university": "University of Ottawa"
+    },
+    "512": {
+        "id": "CLG0512",
+        "university": "Stuttgart National University"
+    },
+    "513": {
+        "id": "CLG0513",
+        "university": "Jakarta Academy"
+    },
+    "514": {
+        "id": "CLG0514",
+        "university": "University of Vienna"
+    },
+    "515": {
+        "id": "CLG0515",
+        "university": "University of Casablanca"
+    },
+    "516": {
+        "id": "CLG0516",
+        "university": "University of Porto"
+    },
+    "517": {
+        "id": "CLG0517",
+        "university": "University of Cairo"
+    },
+    "518": {
+        "id": "CLG0518",
+        "university": "Santiago Academy"
+    },
+    "519": {
+        "id": "CLG0519",
+        "university": "University of Valencia"
+    },
+    "520": {
+        "id": "CLG0520",
+        "university": "Bordeaux School of Technology"
+    },
+    "521": {
+        "id": "CLG0521",
+        "university": "Karachi Metropolitan University"
+    },
+    "522": {
+        "id": "CLG0522",
+        "university": "University of Lyon"
+    },
+    "523": {
+        "id": "CLG0523",
+        "university": "Geneva Metropolitan University"
+    },
+    "524": {
+        "id": "CLG0524",
+        "university": "University of Monterrey"
+    },
+    "525": {
+        "id": "CLG0525",
+        "university": "Phoenix National University"
+    },
+    "526": {
+        "id": "CLG0526",
+        "university": "Stockholm Technical University"
+    },
+    "527": {
+        "id": "CLG0527",
+        "university": "Hamburg College"
+    },
+    "528": {
+        "id": "CLG0528",
+        "university": "University of Seoul"
+    },
+    "529": {
+        "id": "CLG0529",
+        "university": "Perth Technical University"
+    },
+    "530": {
+        "id": "CLG0530",
+        "university": "University of Cracow"
+    },
+    "531": {
+        "id": "CLG0531",
+        "university": "University of Bologna"
+    },
+    "532": {
+        "id": "CLG0532",
+        "university": "Cape Town Metropolitan University"
+    },
+    "533": {
+        "id": "CLG0533",
+        "university": "Houston Institute of Technology"
+    },
+    "534": {
+        "id": "CLG0534",
+        "university": "Dublin Institute of Technology"
+    },
+    "535": {
+        "id": "CLG0535",
+        "university": "University of Cairo"
+    },
+    "536": {
+        "id": "CLG0536",
+        "university": "Rotterdam Technical University"
+    },
+    "537": {
+        "id": "CLG0537",
+        "university": "Kiev Technical University"
+    },
+    "538": {
+        "id": "CLG0538",
+        "university": "University of Mumbai"
+    },
+    "539": {
+        "id": "CLG0539",
+        "university": "Chicago University"
+    },
+    "540": {
+        "id": "CLG0540",
+        "university": "Warsaw Academy"
+    },
+    "541": {
+        "id": "CLG0541",
+        "university": "Lyon Technical University"
+    },
+    "542": {
+        "id": "CLG0542",
+        "university": "Jerusalem Metropolitan University"
+    },
+    "543": {
+        "id": "CLG0543",
+        "university": "St. Petersburg Technical University"
+    },
+    "544": {
+        "id": "CLG0544",
+        "university": "Havana Metropolitan University"
+    },
+    "545": {
+        "id": "CLG0545",
+        "university": "University of Valencia"
+    },
+    "546": {
+        "id": "CLG0546",
+        "university": "University of Tel Aviv"
+    },
+    "547": {
+        "id": "CLG0547",
+        "university": "University of Phoenix"
+    },
+    "548": {
+        "id": "CLG0548",
+        "university": "Delhi College"
+    },
+    "549": {
+        "id": "CLG0549",
+        "university": "University of Helsinki"
+    },
+    "550": {
+        "id": "CLG0550",
+        "university": "Cambridge School of Technology"
+    },
+    "551": {
+        "id": "CLG0551",
+        "university": "University of Hong Kong"
+    },
+    "552": {
+        "id": "CLG0552",
+        "university": "Nairobi Academy"
+    },
+    "553": {
+        "id": "CLG0553",
+        "university": "University of Quito"
+    },
+    "554": {
+        "id": "CLG0554",
+        "university": "Cologne Polytechnic Institute"
+    },
+    "555": {
+        "id": "CLG0555",
+        "university": "Malmo College"
+    },
+    "556": {
+        "id": "CLG0556",
+        "university": "Dhaka University"
+    },
+    "557": {
+        "id": "CLG0557",
+        "university": "University of Sydney"
+    },
+    "558": {
+        "id": "CLG0558",
+        "university": "University of Tokyo"
+    },
+    "559": {
+        "id": "CLG0559",
+        "university": "San Diego Polytechnic Institute"
+    },
+    "560": {
+        "id": "CLG0560",
+        "university": "University of Bogota"
+    },
+    "561": {
+        "id": "CLG0561",
+        "university": "Warsaw National University"
+    },
+    "562": {
+        "id": "CLG0562",
+        "university": "Brussels Technical University"
+    },
+    "563": {
+        "id": "CLG0563",
+        "university": "Zurich Technical University"
+    },
+    "564": {
+        "id": "CLG0564",
+        "university": "Toronto Institute of Technology"
+    },
+    "565": {
+        "id": "CLG0565",
+        "university": "University of Florence"
+    },
+    "566": {
+        "id": "CLG0566",
+        "university": "Delhi University"
+    },
+    "567": {
+        "id": "CLG0567",
+        "university": "University of Zurich"
+    },
+    "568": {
+        "id": "CLG0568",
+        "university": "University of Dallas"
+    },
+    "569": {
+        "id": "CLG0569",
+        "university": "Jakarta National University"
+    },
+    "570": {
+        "id": "CLG0570",
+        "university": "University of Warsaw"
+    },
+    "571": {
+        "id": "CLG0571",
+        "university": "Osaka College"
+    },
+    "572": {
+        "id": "CLG0572",
+        "university": "Quito Polytechnic Institute"
+    },
+    "573": {
+        "id": "CLG0573",
+        "university": "University of Canberra"
+    },
+    "574": {
+        "id": "CLG0574",
+        "university": "University of Chicago"
+    },
+    "575": {
+        "id": "CLG0575",
+        "university": "Karachi Polytechnic Institute"
+    },
+    "576": {
+        "id": "CLG0576",
+        "university": "Dubai Metropolitan University"
+    },
+    "577": {
+        "id": "CLG0577",
+        "university": "University of Hong Kong"
+    },
+    "578": {
+        "id": "CLG0578",
+        "university": "University of Cape Town"
+    },
+    "579": {
+        "id": "CLG0579",
+        "university": "Seoul Institute of Technology"
+    },
+    "580": {
+        "id": "CLG0580",
+        "university": "University of Naples"
+    },
+    "581": {
+        "id": "CLG0581",
+        "university": "Dubai College"
+    },
+    "582": {
+        "id": "CLG0582",
+        "university": "Munich Polytechnic Institute"
+    },
+    "583": {
+        "id": "CLG0583",
+        "university": "University of Porto"
+    },
+    "584": {
+        "id": "CLG0584",
+        "university": "Milan State University"
+    },
+    "585": {
+        "id": "CLG0585",
+        "university": "Athens Polytechnic Institute"
+    },
+    "586": {
+        "id": "CLG0586",
+        "university": "University of Hamburg"
+    },
+    "587": {
+        "id": "CLG0587",
+        "university": "University of Barcelona"
+    },
+    "588": {
+        "id": "CLG0588",
+        "university": "University of Prague"
+    },
+    "589": {
+        "id": "CLG0589",
+        "university": "Tel Aviv State University"
+    },
+    "590": {
+        "id": "CLG0590",
+        "university": "University of Philadelphia"
+    },
+    "591": {
+        "id": "CLG0591",
+        "university": "Nice National University"
+    },
+    "592": {
+        "id": "CLG0592",
+        "university": "Düsseldorf Metropolitan University"
+    },
+    "593": {
+        "id": "CLG0593",
+        "university": "Santiago Polytechnic Institute"
+    },
+    "594": {
+        "id": "CLG0594",
+        "university": "Mumbai Metropolitan University"
+    },
+    "595": {
+        "id": "CLG0595",
+        "university": "Cairo Polytechnic Institute"
+    },
+    "596": {
+        "id": "CLG0596",
+        "university": "Düsseldorf Polytechnic Institute"
+    },
+    "597": {
+        "id": "CLG0597",
+        "university": "University of Seoul"
+    },
+    "598": {
+        "id": "CLG0598",
+        "university": "University of Hamburg"
+    },
+    "599": {
+        "id": "CLG0599",
+        "university": "Ottawa University"
+    },
+    "600": {
+        "id": "CLG0600",
+        "university": "University of Boston"
+    },
+    "601": {
+        "id": "CLG0601",
+        "university": "Jakarta College"
+    },
+    "602": {
+        "id": "CLG0602",
+        "university": "Wellington State University"
+    },
+    "603": {
+        "id": "CLG0603",
+        "university": "University of Casablanca"
+    },
+    "604": {
+        "id": "CLG0604",
+        "university": "Oslo Academy"
+    },
+    "605": {
+        "id": "CLG0605",
+        "university": "Madrid Institute of Technology"
+    },
+    "606": {
+        "id": "CLG0606",
+        "university": "Perth College"
+    },
+    "607": {
+        "id": "CLG0607",
+        "university": "Barcelona University"
+    },
+    "608": {
+        "id": "CLG0608",
+        "university": "Denver School of Technology"
+    },
+    "609": {
+        "id": "CLG0609",
+        "university": "Helsinki Academy"
+    },
+    "610": {
+        "id": "CLG0610",
+        "university": "Lisbon State University"
+    },
+    "611": {
+        "id": "CLG0611",
+        "university": "University of Düsseldorf"
+    },
+    "612": {
+        "id": "CLG0612",
+        "university": "Wellington Polytechnic Institute"
+    },
+    "613": {
+        "id": "CLG0613",
+        "university": "Salvador Institute of Technology"
+    },
+    "614": {
+        "id": "CLG0614",
+        "university": "University of Kiev"
+    },
+    "615": {
+        "id": "CLG0615",
+        "university": "Shanghai State University"
+    },
+    "616": {
+        "id": "CLG0616",
+        "university": "Jerusalem Polytechnic Institute"
+    },
+    "617": {
+        "id": "CLG0617",
+        "university": "Guadalajara University"
+    },
+    "618": {
+        "id": "CLG0618",
+        "university": "University of Bangkok"
+    },
+    "619": {
+        "id": "CLG0619",
+        "university": "Hong Kong College"
+    },
+    "620": {
+        "id": "CLG0620",
+        "university": "University of Manila"
+    },
+    "621": {
+        "id": "CLG0621",
+        "university": "University of Barcelona"
+    },
+    "622": {
+        "id": "CLG0622",
+        "university": "University of Budapest"
+    },
+    "623": {
+        "id": "CLG0623",
+        "university": "University of Buenos Aires"
+    },
+    "624": {
+        "id": "CLG0624",
+        "university": "Salvador Metropolitan University"
+    },
+    "625": {
+        "id": "CLG0625",
+        "university": "University of Berlin"
+    },
+    "626": {
+        "id": "CLG0626",
+        "university": "University of Wellington"
+    },
+    "627": {
+        "id": "CLG0627",
+        "university": "Zagreb Institute of Technology"
+    },
+    "628": {
+        "id": "CLG0628",
+        "university": "University of Düsseldorf"
+    },
+    "629": {
+        "id": "CLG0629",
+        "university": "University of Toronto"
+    },
+    "630": {
+        "id": "CLG0630",
+        "university": "University of Mumbai"
+    },
+    "631": {
+        "id": "CLG0631",
+        "university": "Casablanca Technical University"
+    },
+    "632": {
+        "id": "CLG0632",
+        "university": "Manila University"
+    },
+    "633": {
+        "id": "CLG0633",
+        "university": "Florence School of Technology"
+    },
+    "634": {
+        "id": "CLG0634",
+        "university": "University of Nairobi"
+    },
+    "635": {
+        "id": "CLG0635",
+        "university": "Helsinki University"
+    },
+    "636": {
+        "id": "CLG0636",
+        "university": "Brussels Technical University"
+    },
+    "637": {
+        "id": "CLG0637",
+        "university": "Wellington University"
+    },
+    "638": {
+        "id": "CLG0638",
+        "university": "University of Rotterdam"
+    },
+    "639": {
+        "id": "CLG0639",
+        "university": "Osaka Metropolitan University"
+    },
+    "640": {
+        "id": "CLG0640",
+        "university": "University of Nice"
+    },
+    "641": {
+        "id": "CLG0641",
+        "university": "University of San Diego"
+    },
+    "642": {
+        "id": "CLG0642",
+        "university": "Houston Technical University"
+    },
+    "643": {
+        "id": "CLG0643",
+        "university": "Miami Metropolitan University"
+    },
+    "644": {
+        "id": "CLG0644",
+        "university": "University of San Francisco"
+    },
+    "645": {
+        "id": "CLG0645",
+        "university": "Porto State University"
+    },
+    "646": {
+        "id": "CLG0646",
+        "university": "Bucharest Institute of Technology"
+    },
+    "647": {
+        "id": "CLG0647",
+        "university": "University of Denver"
+    },
+    "648": {
+        "id": "CLG0648",
+        "university": "University of Marseille"
+    },
+    "649": {
+        "id": "CLG0649",
+        "university": "University of Wellington"
+    },
+    "650": {
+        "id": "CLG0650",
+        "university": "Rotterdam Institute of Technology"
+    },
+    "651": {
+        "id": "CLG0651",
+        "university": "University of Monterrey"
+    },
+    "652": {
+        "id": "CLG0652",
+        "university": "Bogota School of Technology"
+    },
+    "653": {
+        "id": "CLG0653",
+        "university": "University of Cologne"
+    },
+    "654": {
+        "id": "CLG0654",
+        "university": "University of Canberra"
+    },
+    "655": {
+        "id": "CLG0655",
+        "university": "University of Tallinn"
+    },
+    "656": {
+        "id": "CLG0656",
+        "university": "University of Zagreb"
+    },
+    "657": {
+        "id": "CLG0657",
+        "university": "University of Santiago"
+    },
+    "658": {
+        "id": "CLG0658",
+        "university": "Florence Metropolitan University"
+    },
+    "659": {
+        "id": "CLG0659",
+        "university": "University of Osaka"
+    },
+    "660": {
+        "id": "CLG0660",
+        "university": "Rio de Janeiro Academy"
+    },
+    "661": {
+        "id": "CLG0661",
+        "university": "Boston State University"
+    },
+    "662": {
+        "id": "CLG0662",
+        "university": "Munich University"
+    },
+    "663": {
+        "id": "CLG0663",
+        "university": "University of Tokyo"
+    },
+    "664": {
+        "id": "CLG0664",
+        "university": "University of Monterrey"
+    },
+    "665": {
+        "id": "CLG0665",
+        "university": "Monterrey Metropolitan University"
+    },
+    "666": {
+        "id": "CLG0666",
+        "university": "University of Frankfurt"
+    },
+    "667": {
+        "id": "CLG0667",
+        "university": "University of Cairo"
+    },
+    "668": {
+        "id": "CLG0668",
+        "university": "University of Salvador"
+    },
+    "669": {
+        "id": "CLG0669",
+        "university": "St. Petersburg University"
+    },
+    "670": {
+        "id": "CLG0670",
+        "university": "University of Moscow"
+    },
+    "671": {
+        "id": "CLG0671",
+        "university": "University of Nice"
+    },
+    "672": {
+        "id": "CLG0672",
+        "university": "Buenos Aires Technical University"
+    },
+    "673": {
+        "id": "CLG0673",
+        "university": "University of Perth"
+    },
+    "674": {
+        "id": "CLG0674",
+        "university": "Taipei School of Technology"
+    },
+    "675": {
+        "id": "CLG0675",
+        "university": "Zurich Metropolitan University"
+    },
+    "676": {
+        "id": "CLG0676",
+        "university": "Santiago National University"
+    },
+    "677": {
+        "id": "CLG0677",
+        "university": "University of Zagreb"
+    },
+    "678": {
+        "id": "CLG0678",
+        "university": "University of Melbourne"
+    },
+    "679": {
+        "id": "CLG0679",
+        "university": "University of Munich"
+    },
+    "680": {
+        "id": "CLG0680",
+        "university": "Denver Institute of Technology"
+    },
+    "681": {
+        "id": "CLG0681",
+        "university": "University of Paris"
+    },
+    "682": {
+        "id": "CLG0682",
+        "university": "Athens Technical University"
+    },
+    "683": {
+        "id": "CLG0683",
+        "university": "Paris Metropolitan University"
+    },
+    "684": {
+        "id": "CLG0684",
+        "university": "Seoul University"
+    },
+    "685": {
+        "id": "CLG0685",
+        "university": "University of Havana"
+    },
+    "686": {
+        "id": "CLG0686",
+        "university": "Manila College"
+    },
+    "687": {
+        "id": "CLG0687",
+        "university": "University of Cairo"
+    },
+    "688": {
+        "id": "CLG0688",
+        "university": "University of Mexico City"
+    },
+    "689": {
+        "id": "CLG0689",
+        "university": "Guadalajara Academy"
+    },
+    "690": {
+        "id": "CLG0690",
+        "university": "University of Chicago"
+    },
+    "691": {
+        "id": "CLG0691",
+        "university": "Santiago Academy"
+    },
+    "692": {
+        "id": "CLG0692",
+        "university": "University of Cambridge"
+    },
+    "693": {
+        "id": "CLG0693",
+        "university": "Bangalore Polytechnic Institute"
+    },
+    "694": {
+        "id": "CLG0694",
+        "university": "Naples Academy"
+    },
+    "695": {
+        "id": "CLG0695",
+        "university": "University of Osaka"
+    },
+    "696": {
+        "id": "CLG0696",
+        "university": "University of Cracow"
+    },
+    "697": {
+        "id": "CLG0697",
+        "university": "Frankfurt School of Technology"
+    },
+    "698": {
+        "id": "CLG0698",
+        "university": "University of Warsaw"
+    },
+    "699": {
+        "id": "CLG0699",
+        "university": "Seoul Institute of Technology"
+    },
+    "700": {
+        "id": "CLG0700",
+        "university": "Stuttgart Academy"
+    },
+    "701": {
+        "id": "CLG0701",
+        "university": "Rome Polytechnic Institute"
+    },
+    "702": {
+        "id": "CLG0702",
+        "university": "Dublin Polytechnic Institute"
+    },
+    "703": {
+        "id": "CLG0703",
+        "university": "University of Budapest"
+    },
+    "704": {
+        "id": "CLG0704",
+        "university": "Los Angeles Polytechnic Institute"
+    },
+    "705": {
+        "id": "CLG0705",
+        "university": "University of Edinburgh"
+    },
+    "706": {
+        "id": "CLG0706",
+        "university": "Santiago State University"
+    },
+    "707": {
+        "id": "CLG0707",
+        "university": "University of Hong Kong"
+    },
+    "708": {
+        "id": "CLG0708",
+        "university": "Paris Polytechnic Institute"
+    },
+    "709": {
+        "id": "CLG0709",
+        "university": "University of Toronto"
+    },
+    "710": {
+        "id": "CLG0710",
+        "university": "Seoul Institute of Technology"
+    },
+    "711": {
+        "id": "CLG0711",
+        "university": "Moscow University"
+    },
+    "712": {
+        "id": "CLG0712",
+        "university": "Munich State University"
+    },
+    "713": {
+        "id": "CLG0713",
+        "university": "Frankfurt Metropolitan University"
+    },
+    "714": {
+        "id": "CLG0714",
+        "university": "University of Johannesburg"
+    },
+    "715": {
+        "id": "CLG0715",
+        "university": "University of Phoenix"
+    },
+    "716": {
+        "id": "CLG0716",
+        "university": "University of Valencia"
+    },
+    "717": {
+        "id": "CLG0717",
+        "university": "Manila Technical University"
+    },
+    "718": {
+        "id": "CLG0718",
+        "university": "University of Philadelphia"
+    },
+    "719": {
+        "id": "CLG0719",
+        "university": "University of Rome"
+    },
+    "720": {
+        "id": "CLG0720",
+        "university": "University of Edinburgh"
+    },
+    "721": {
+        "id": "CLG0721",
+        "university": "Warsaw Academy"
+    },
+    "722": {
+        "id": "CLG0722",
+        "university": "University of Melbourne"
+    },
+    "723": {
+        "id": "CLG0723",
+        "university": "University of Milan"
+    },
+    "724": {
+        "id": "CLG0724",
+        "university": "Munich Metropolitan University"
+    },
+    "725": {
+        "id": "CLG0725",
+        "university": "University of Boston"
+    },
+    "726": {
+        "id": "CLG0726",
+        "university": "University of Malmo"
+    },
+    "727": {
+        "id": "CLG0727",
+        "university": "Brussels School of Technology"
+    },
+    "728": {
+        "id": "CLG0728",
+        "university": "Chicago University"
+    },
+    "729": {
+        "id": "CLG0729",
+        "university": "University of New York"
+    },
+    "730": {
+        "id": "CLG0730",
+        "university": "University of Karachi"
+    },
+    "731": {
+        "id": "CLG0731",
+        "university": "University of Boston"
+    },
+    "732": {
+        "id": "CLG0732",
+        "university": "Hamburg University"
+    },
+    "733": {
+        "id": "CLG0733",
+        "university": "Lyon Institute of Technology"
+    },
+    "734": {
+        "id": "CLG0734",
+        "university": "University of Stuttgart"
+    },
+    "735": {
+        "id": "CLG0735",
+        "university": "Barcelona Polytechnic Institute"
+    },
+    "736": {
+        "id": "CLG0736",
+        "university": "Moscow Polytechnic Institute"
+    },
+    "737": {
+        "id": "CLG0737",
+        "university": "University of Seattle"
+    },
+    "738": {
+        "id": "CLG0738",
+        "university": "University of Cambridge"
+    },
+    "739": {
+        "id": "CLG0739",
+        "university": "Cairo Metropolitan University"
+    },
+    "740": {
+        "id": "CLG0740",
+        "university": "Bangkok Metropolitan University"
+    },
+    "741": {
+        "id": "CLG0741",
+        "university": "University of Rotterdam"
+    },
+    "742": {
+        "id": "CLG0742",
+        "university": "University of Kiev"
+    },
+    "743": {
+        "id": "CLG0743",
+        "university": "Karachi Academy"
+    },
+    "744": {
+        "id": "CLG0744",
+        "university": "University of Montreal"
+    },
+    "745": {
+        "id": "CLG0745",
+        "university": "Bangalore School of Technology"
+    },
+    "746": {
+        "id": "CLG0746",
+        "university": "University of San Francisco"
+    },
+    "747": {
+        "id": "CLG0747",
+        "university": "University of Shanghai"
+    },
+    "748": {
+        "id": "CLG0748",
+        "university": "Santiago College"
+    },
+    "749": {
+        "id": "CLG0749",
+        "university": "Brisbane Polytechnic Institute"
+    },
+    "750": {
+        "id": "CLG0750",
+        "university": "University of Phoenix"
+    },
+    "751": {
+        "id": "CLG0751",
+        "university": "University of Boston"
+    },
+    "752": {
+        "id": "CLG0752",
+        "university": "Hamburg Polytechnic Institute"
+    },
+    "753": {
+        "id": "CLG0753",
+        "university": "University of Kiev"
+    },
+    "754": {
+        "id": "CLG0754",
+        "university": "Quito Metropolitan University"
+    },
+    "755": {
+        "id": "CLG0755",
+        "university": "University of Tallinn"
+    },
+    "756": {
+        "id": "CLG0756",
+        "university": "University of Taipei"
+    },
+    "757": {
+        "id": "CLG0757",
+        "university": "St. Petersburg National University"
+    },
+    "758": {
+        "id": "CLG0758",
+        "university": "University of Dhaka"
+    },
+    "759": {
+        "id": "CLG0759",
+        "university": "Düsseldorf University"
+    },
+    "760": {
+        "id": "CLG0760",
+        "university": "University of Bucharest"
+    },
+    "761": {
+        "id": "CLG0761",
+        "university": "Rio de Janeiro Institute of Technology"
+    },
+    "762": {
+        "id": "CLG0762",
+        "university": "Cologne Technical University"
+    },
+    "763": {
+        "id": "CLG0763",
+        "university": "University of St. Petersburg"
+    },
+    "764": {
+        "id": "CLG0764",
+        "university": "Johannesburg College"
+    },
+    "765": {
+        "id": "CLG0765",
+        "university": "Cambridge Metropolitan University"
+    },
+    "766": {
+        "id": "CLG0766",
+        "university": "University of Bangalore"
+    },
+    "767": {
+        "id": "CLG0767",
+        "university": "Cambridge University"
+    },
+    "768": {
+        "id": "CLG0768",
+        "university": "University of Stockholm"
+    },
+    "769": {
+        "id": "CLG0769",
+        "university": "University of Edinburgh"
+    },
+    "770": {
+        "id": "CLG0770",
+        "university": "University of Jakarta"
+    },
+    "771": {
+        "id": "CLG0771",
+        "university": "Kiev Technical University"
+    },
+    "772": {
+        "id": "CLG0772",
+        "university": "Melbourne Institute of Technology"
+    },
+    "773": {
+        "id": "CLG0773",
+        "university": "University of Boston"
+    },
+    "774": {
+        "id": "CLG0774",
+        "university": "St. Petersburg Institute of Technology"
+    },
+    "775": {
+        "id": "CLG0775",
+        "university": "University of Frankfurt"
+    },
+    "776": {
+        "id": "CLG0776",
+        "university": "Malmo Institute of Technology"
+    },
+    "777": {
+        "id": "CLG0777",
+        "university": "Milan State University"
+    },
+    "778": {
+        "id": "CLG0778",
+        "university": "Amsterdam Polytechnic Institute"
+    },
+    "779": {
+        "id": "CLG0779",
+        "university": "University of Malmo"
+    },
+    "780": {
+        "id": "CLG0780",
+        "university": "Helsinki Institute of Technology"
+    },
+    "781": {
+        "id": "CLG0781",
+        "university": "Dallas Institute of Technology"
+    },
+    "782": {
+        "id": "CLG0782",
+        "university": "Stuttgart College"
+    },
+    "783": {
+        "id": "CLG0783",
+        "university": "University of Shanghai"
+    },
+    "784": {
+        "id": "CLG0784",
+        "university": "Casablanca College"
+    },
+    "785": {
+        "id": "CLG0785",
+        "university": "Tokyo Academy"
+    },
+    "786": {
+        "id": "CLG0786",
+        "university": "University of Casablanca"
+    },
+    "787": {
+        "id": "CLG0787",
+        "university": "Florence College"
+    },
+    "788": {
+        "id": "CLG0788",
+        "university": "University of Seoul"
+    },
+    "789": {
+        "id": "CLG0789",
+        "university": "University of Lima"
+    },
+    "790": {
+        "id": "CLG0790",
+        "university": "University of Cambridge"
+    },
+    "791": {
+        "id": "CLG0791",
+        "university": "Kiev Polytechnic Institute"
+    },
+    "792": {
+        "id": "CLG0792",
+        "university": "University of Zagreb"
+    },
+    "793": {
+        "id": "CLG0793",
+        "university": "Porto Institute of Technology"
+    },
+    "794": {
+        "id": "CLG0794",
+        "university": "Moscow College"
+    },
+    "795": {
+        "id": "CLG0795",
+        "university": "University of Salvador"
+    },
+    "796": {
+        "id": "CLG0796",
+        "university": "University of Nairobi"
+    },
+    "797": {
+        "id": "CLG0797",
+        "university": "University of Delhi"
+    },
+    "798": {
+        "id": "CLG0798",
+        "university": "San Diego National University"
+    },
+    "799": {
+        "id": "CLG0799",
+        "university": "University of Montreal"
+    },
+    "800": {
+        "id": "CLG0800",
+        "university": "University of Ottawa"
+    },
+    "801": {
+        "id": "CLG0801",
+        "university": "Stuttgart Academy"
+    },
+    "802": {
+        "id": "CLG0802",
+        "university": "University of Cracow"
+    },
+    "803": {
+        "id": "CLG0803",
+        "university": "San Diego Metropolitan University"
+    },
+    "804": {
+        "id": "CLG0804",
+        "university": "Wellington Technical University"
+    },
+    "805": {
+        "id": "CLG0805",
+        "university": "University of Boston"
+    },
+    "806": {
+        "id": "CLG0806",
+        "university": "University of Miami"
+    },
+    "807": {
+        "id": "CLG0807",
+        "university": "University of San Francisco"
+    },
+    "808": {
+        "id": "CLG0808",
+        "university": "University of Geneva"
+    },
+    "809": {
+        "id": "CLG0809",
+        "university": "University of Los Angeles"
+    },
+    "810": {
+        "id": "CLG0810",
+        "university": "Zurich University"
+    },
+    "811": {
+        "id": "CLG0811",
+        "university": "Warsaw University"
+    },
+    "812": {
+        "id": "CLG0812",
+        "university": "University of Lima"
+    },
+    "813": {
+        "id": "CLG0813",
+        "university": "Seoul Polytechnic Institute"
+    },
+    "814": {
+        "id": "CLG0814",
+        "university": "Copenhagen National University"
+    },
+    "815": {
+        "id": "CLG0815",
+        "university": "Seville State University"
+    },
+    "816": {
+        "id": "CLG0816",
+        "university": "University of Montreal"
+    },
+    "817": {
+        "id": "CLG0817",
+        "university": "Ottawa Technical University"
+    },
+    "818": {
+        "id": "CLG0818",
+        "university": "Karachi Technical University"
+    },
+    "819": {
+        "id": "CLG0819",
+        "university": "Boston Academy"
+    },
+    "820": {
+        "id": "CLG0820",
+        "university": "Osaka Academy"
+    },
+    "821": {
+        "id": "CLG0821",
+        "university": "Salvador Institute of Technology"
+    },
+    "822": {
+        "id": "CLG0822",
+        "university": "Melbourne Polytechnic Institute"
+    },
+    "823": {
+        "id": "CLG0823",
+        "university": "University of Brisbane"
+    },
+    "824": {
+        "id": "CLG0824",
+        "university": "Seoul National University"
+    },
+    "825": {
+        "id": "CLG0825",
+        "university": "University of Los Angeles"
+    },
+    "826": {
+        "id": "CLG0826",
+        "university": "University of Brussels"
+    },
+    "827": {
+        "id": "CLG0827",
+        "university": "University of Vienna"
+    },
+    "828": {
+        "id": "CLG0828",
+        "university": "University of Sydney"
+    },
+    "829": {
+        "id": "CLG0829",
+        "university": "Casablanca Metropolitan University"
+    },
+    "830": {
+        "id": "CLG0830",
+        "university": "University of Singapore"
+    },
+    "831": {
+        "id": "CLG0831",
+        "university": "University of Taipei"
+    },
+    "832": {
+        "id": "CLG0832",
+        "university": "Philadelphia College"
+    },
+    "833": {
+        "id": "CLG0833",
+        "university": "University of Mumbai"
+    },
+    "834": {
+        "id": "CLG0834",
+        "university": "University of Canberra"
+    },
+    "835": {
+        "id": "CLG0835",
+        "university": "University of Moscow"
+    },
+    "836": {
+        "id": "CLG0836",
+        "university": "Moscow Polytechnic Institute"
+    },
+    "837": {
+        "id": "CLG0837",
+        "university": "Philadelphia State University"
+    },
+    "838": {
+        "id": "CLG0838",
+        "university": "University of Porto"
+    },
+    "839": {
+        "id": "CLG0839",
+        "university": "University of Oslo"
+    },
+    "840": {
+        "id": "CLG0840",
+        "university": "Nairobi Metropolitan University"
+    },
+    "841": {
+        "id": "CLG0841",
+        "university": "Tel Aviv School of Technology"
+    },
+    "842": {
+        "id": "CLG0842",
+        "university": "University of São Paulo"
+    },
+    "843": {
+        "id": "CLG0843",
+        "university": "University of Edinburgh"
+    },
+    "844": {
+        "id": "CLG0844",
+        "university": "Budapest College"
+    },
+    "845": {
+        "id": "CLG0845",
+        "university": "University of Amsterdam"
+    },
+    "846": {
+        "id": "CLG0846",
+        "university": "Denver Technical University"
+    },
+    "847": {
+        "id": "CLG0847",
+        "university": "Ottawa Polytechnic Institute"
+    },
+    "848": {
+        "id": "CLG0848",
+        "university": "Gothenburg College"
+    },
+    "849": {
+        "id": "CLG0849",
+        "university": "Quito Institute of Technology"
+    },
+    "850": {
+        "id": "CLG0850",
+        "university": "Seattle Polytechnic Institute"
+    },
+    "851": {
+        "id": "CLG0851",
+        "university": "University of Ottawa"
+    },
+    "852": {
+        "id": "CLG0852",
+        "university": "Edinburgh Metropolitan University"
+    },
+    "853": {
+        "id": "CLG0853",
+        "university": "Warsaw School of Technology"
+    },
+    "854": {
+        "id": "CLG0854",
+        "university": "Houston School of Technology"
+    },
+    "855": {
+        "id": "CLG0855",
+        "university": "Moscow Metropolitan University"
+    },
+    "856": {
+        "id": "CLG0856",
+        "university": "University of Zagreb"
+    },
+    "857": {
+        "id": "CLG0857",
+        "university": "Phoenix Technical University"
+    },
+    "858": {
+        "id": "CLG0858",
+        "university": "University of Quito"
+    },
+    "859": {
+        "id": "CLG0859",
+        "university": "University of Bangkok"
+    },
+    "860": {
+        "id": "CLG0860",
+        "university": "Gothenburg Technical University"
+    },
+    "861": {
+        "id": "CLG0861",
+        "university": "Edinburgh Technical University"
+    },
+    "862": {
+        "id": "CLG0862",
+        "university": "University of Helsinki"
+    },
+    "863": {
+        "id": "CLG0863",
+        "university": "University of Bangalore"
+    },
+    "864": {
+        "id": "CLG0864",
+        "university": "University of Hong Kong"
+    },
+    "865": {
+        "id": "CLG0865",
+        "university": "University of Ottawa"
+    },
+    "866": {
+        "id": "CLG0866",
+        "university": "University of Athens"
+    },
+    "867": {
+        "id": "CLG0867",
+        "university": "University of Hanoi"
+    },
+    "868": {
+        "id": "CLG0868",
+        "university": "Bangkok Institute of Technology"
+    },
+    "869": {
+        "id": "CLG0869",
+        "university": "Taipei Institute of Technology"
+    },
+    "870": {
+        "id": "CLG0870",
+        "university": "University of Hong Kong"
+    },
+    "871": {
+        "id": "CLG0871",
+        "university": "Bologna Institute of Technology"
+    },
+    "872": {
+        "id": "CLG0872",
+        "university": "Vancouver State University"
+    },
+    "873": {
+        "id": "CLG0873",
+        "university": "Geneva Polytechnic Institute"
+    },
+    "874": {
+        "id": "CLG0874",
+        "university": "University of Salvador"
+    },
+    "875": {
+        "id": "CLG0875",
+        "university": "Zagreb Institute of Technology"
+    },
+    "876": {
+        "id": "CLG0876",
+        "university": "Brussels School of Technology"
+    },
+    "877": {
+        "id": "CLG0877",
+        "university": "University of New York"
+    },
+    "878": {
+        "id": "CLG0878",
+        "university": "São Paulo Technical University"
+    },
+    "879": {
+        "id": "CLG0879",
+        "university": "University of New York"
+    },
+    "880": {
+        "id": "CLG0880",
+        "university": "Guadalajara Institute of Technology"
+    },
+    "881": {
+        "id": "CLG0881",
+        "university": "University of Rotterdam"
+    },
+    "882": {
+        "id": "CLG0882",
+        "university": "University of Prague"
+    },
+    "883": {
+        "id": "CLG0883",
+        "university": "University of Bangalore"
+    },
+    "884": {
+        "id": "CLG0884",
+        "university": "University of Zurich"
+    },
+    "885": {
+        "id": "CLG0885",
+        "university": "Amsterdam Academy"
+    },
+    "886": {
+        "id": "CLG0886",
+        "university": "Geneva Technical University"
+    },
+    "887": {
+        "id": "CLG0887",
+        "university": "University of Budapest"
+    },
+    "888": {
+        "id": "CLG0888",
+        "university": "University of Dublin"
+    },
+    "889": {
+        "id": "CLG0889",
+        "university": "Porto College"
+    },
+    "890": {
+        "id": "CLG0890",
+        "university": "University of Yokohama"
+    },
+    "891": {
+        "id": "CLG0891",
+        "university": "University of London"
+    },
+    "892": {
+        "id": "CLG0892",
+        "university": "University of Havana"
+    },
+    "893": {
+        "id": "CLG0893",
+        "university": "St. Petersburg Technical University"
+    },
+    "894": {
+        "id": "CLG0894",
+        "university": "University of Helsinki"
+    },
+    "895": {
+        "id": "CLG0895",
+        "university": "Melbourne University"
+    },
+    "896": {
+        "id": "CLG0896",
+        "university": "University of Zurich"
+    },
+    "897": {
+        "id": "CLG0897",
+        "university": "University of Dubai"
+    },
+    "898": {
+        "id": "CLG0898",
+        "university": "University of Cracow"
+    },
+    "899": {
+        "id": "CLG0899",
+        "university": "New York Institute of Technology"
+    },
+    "900": {
+        "id": "CLG0900",
+        "university": "Bucharest College"
+    },
+    "901": {
+        "id": "CLG0901",
+        "university": "Jerusalem Metropolitan University"
+    },
+    "902": {
+        "id": "CLG0902",
+        "university": "Cape Town Polytechnic Institute"
+    },
+    "903": {
+        "id": "CLG0903",
+        "university": "San Diego Academy"
+    },
+    "904": {
+        "id": "CLG0904",
+        "university": "University of Bucharest"
+    },
+    "905": {
+        "id": "CLG0905",
+        "university": "Hamburg Institute of Technology"
+    },
+    "906": {
+        "id": "CLG0906",
+        "university": "University of Chicago"
+    },
+    "907": {
+        "id": "CLG0907",
+        "university": "University of Cardiff"
+    },
+    "908": {
+        "id": "CLG0908",
+        "university": "Istanbul State University"
+    },
+    "909": {
+        "id": "CLG0909",
+        "university": "Marseille University"
+    },
+    "910": {
+        "id": "CLG0910",
+        "university": "Hanoi Polytechnic Institute"
+    },
+    "911": {
+        "id": "CLG0911",
+        "university": "Venice College"
+    },
+    "912": {
+        "id": "CLG0912",
+        "university": "Cologne School of Technology"
+    },
+    "913": {
+        "id": "CLG0913",
+        "university": "Prague University"
+    },
+    "914": {
+        "id": "CLG0914",
+        "university": "University of Karachi"
+    },
+    "915": {
+        "id": "CLG0915",
+        "university": "University of Los Angeles"
+    },
+    "916": {
+        "id": "CLG0916",
+        "university": "Madrid School of Technology"
+    },
+    "917": {
+        "id": "CLG0917",
+        "university": "University of Madrid"
+    },
+    "918": {
+        "id": "CLG0918",
+        "university": "Sydney School of Technology"
+    },
+    "919": {
+        "id": "CLG0919",
+        "university": "University of Edinburgh"
+    },
+    "920": {
+        "id": "CLG0920",
+        "university": "Oslo Metropolitan University"
+    },
+    "921": {
+        "id": "CLG0921",
+        "university": "Vienna National University"
+    },
+    "922": {
+        "id": "CLG0922",
+        "university": "University of Vienna"
+    },
+    "923": {
+        "id": "CLG0923",
+        "university": "Philadelphia College"
+    },
+    "924": {
+        "id": "CLG0924",
+        "university": "Dubai College"
+    },
+    "925": {
+        "id": "CLG0925",
+        "university": "University of Bologna"
+    },
+    "926": {
+        "id": "CLG0926",
+        "university": "São Paulo Academy"
+    },
+    "927": {
+        "id": "CLG0927",
+        "university": "Perth National University"
+    },
+    "928": {
+        "id": "CLG0928",
+        "university": "University of Toronto"
+    },
+    "929": {
+        "id": "CLG0929",
+        "university": "University of San Diego"
+    },
+    "930": {
+        "id": "CLG0930",
+        "university": "University of Vienna"
+    },
+    "931": {
+        "id": "CLG0931",
+        "university": "University of Nice"
+    },
+    "932": {
+        "id": "CLG0932",
+        "university": "University of Salvador"
+    },
+    "933": {
+        "id": "CLG0933",
+        "university": "University of Houston"
+    },
+    "934": {
+        "id": "CLG0934",
+        "university": "University of Milan"
+    },
+    "935": {
+        "id": "CLG0935",
+        "university": "University of Singapore"
+    },
+    "936": {
+        "id": "CLG0936",
+        "university": "University of Taipei"
+    },
+    "937": {
+        "id": "CLG0937",
+        "university": "University of Paris"
+    },
+    "938": {
+        "id": "CLG0938",
+        "university": "Florence State University"
+    },
+    "939": {
+        "id": "CLG0939",
+        "university": "University of Bologna"
+    },
+    "940": {
+        "id": "CLG0940",
+        "university": "Düsseldorf State University"
+    },
+    "941": {
+        "id": "CLG0941",
+        "university": "Nice Metropolitan University"
+    },
+    "942": {
+        "id": "CLG0942",
+        "university": "Marseille Academy"
+    },
+    "943": {
+        "id": "CLG0943",
+        "university": "University of Frankfurt"
+    },
+    "944": {
+        "id": "CLG0944",
+        "university": "University of Stockholm"
+    },
+    "945": {
+        "id": "CLG0945",
+        "university": "University of Madrid"
+    },
+    "946": {
+        "id": "CLG0946",
+        "university": "University of Berlin"
+    },
+    "947": {
+        "id": "CLG0947",
+        "university": "University of Naples"
+    },
+    "948": {
+        "id": "CLG0948",
+        "university": "Lisbon Metropolitan University"
+    },
+    "949": {
+        "id": "CLG0949",
+        "university": "University of Athens"
+    },
+    "950": {
+        "id": "CLG0950",
+        "university": "University of Naples"
+    },
+    "951": {
+        "id": "CLG0951",
+        "university": "Taipei Institute of Technology"
+    },
+    "952": {
+        "id": "CLG0952",
+        "university": "Cairo State University"
+    },
+    "953": {
+        "id": "CLG0953",
+        "university": "Taipei Academy"
+    },
+    "954": {
+        "id": "CLG0954",
+        "university": "Oslo College"
+    },
+    "955": {
+        "id": "CLG0955",
+        "university": "Berlin College"
+    },
+    "956": {
+        "id": "CLG0956",
+        "university": "University of Phoenix"
+    },
+    "957": {
+        "id": "CLG0957",
+        "university": "University of Gothenburg"
+    },
+    "958": {
+        "id": "CLG0958",
+        "university": "Montreal Metropolitan University"
+    },
+    "959": {
+        "id": "CLG0959",
+        "university": "University of Manila"
+    },
+    "960": {
+        "id": "CLG0960",
+        "university": "University of Cologne"
+    },
+    "961": {
+        "id": "CLG0961",
+        "university": "Stockholm Polytechnic Institute"
+    },
+    "962": {
+        "id": "CLG0962",
+        "university": "University of Ottawa"
+    },
+    "963": {
+        "id": "CLG0963",
+        "university": "Rome College"
+    },
+    "964": {
+        "id": "CLG0964",
+        "university": "University of Melbourne"
+    },
+    "965": {
+        "id": "CLG0965",
+        "university": "University of Munich"
+    },
+    "966": {
+        "id": "CLG0966",
+        "university": "Florence State University"
+    },
+    "967": {
+        "id": "CLG0967",
+        "university": "University of Edinburgh"
+    },
+    "968": {
+        "id": "CLG0968",
+        "university": "University of Stockholm"
+    },
+    "969": {
+        "id": "CLG0969",
+        "university": "Delhi Institute of Technology"
+    },
+    "970": {
+        "id": "CLG0970",
+        "university": "Lima Polytechnic Institute"
+    },
+    "971": {
+        "id": "CLG0971",
+        "university": "University of Nairobi"
+    },
+    "972": {
+        "id": "CLG0972",
+        "university": "Singapore Institute of Technology"
+    },
+    "973": {
+        "id": "CLG0973",
+        "university": "Vienna State University"
+    },
+    "974": {
+        "id": "CLG0974",
+        "university": "University of Houston"
+    },
+    "975": {
+        "id": "CLG0975",
+        "university": "Yokohama Polytechnic Institute"
+    },
+    "976": {
+        "id": "CLG0976",
+        "university": "University of Santiago"
+    },
+    "977": {
+        "id": "CLG0977",
+        "university": "Florence Institute of Technology"
+    },
+    "978": {
+        "id": "CLG0978",
+        "university": "Havana Metropolitan University"
+    },
+    "979": {
+        "id": "CLG0979",
+        "university": "University of Philadelphia"
+    },
+    "980": {
+        "id": "CLG0980",
+        "university": "Phoenix University"
+    },
+    "981": {
+        "id": "CLG0981",
+        "university": "University of Seoul"
+    },
+    "982": {
+        "id": "CLG0982",
+        "university": "San Diego Technical University"
+    },
+    "983": {
+        "id": "CLG0983",
+        "university": "Geneva School of Technology"
+    },
+    "984": {
+        "id": "CLG0984",
+        "university": "St. Petersburg Polytechnic Institute"
+    },
+    "985": {
+        "id": "CLG0985",
+        "university": "University of Casablanca"
+    },
+    "986": {
+        "id": "CLG0986",
+        "university": "Malmo State University"
+    },
+    "987": {
+        "id": "CLG0987",
+        "university": "Moscow College"
+    },
+    "988": {
+        "id": "CLG0988",
+        "university": "Phoenix School of Technology"
+    },
+    "989": {
+        "id": "CLG0989",
+        "university": "St. Petersburg State University"
+    },
+    "990": {
+        "id": "CLG0990",
+        "university": "Marseille Academy"
+    },
+    "991": {
+        "id": "CLG0991",
+        "university": "Rotterdam Academy"
+    },
+    "992": {
+        "id": "CLG0992",
+        "university": "University of Berlin"
+    },
+    "993": {
+        "id": "CLG0993",
+        "university": "University of Dubai"
+    },
+    "994": {
+        "id": "CLG0994",
+        "university": "University of Bogota"
+    },
+    "995": {
+        "id": "CLG0995",
+        "university": "Tokyo School of Technology"
+    },
+    "996": {
+        "id": "CLG0996",
+        "university": "University of Düsseldorf"
+    },
+    "997": {
+        "id": "CLG0997",
+        "university": "Geneva Academy"
+    },
+    "998": {
+        "id": "CLG0998",
+        "university": "University of Dresden"
+    },
+    "999": {
+        "id": "CLG0999",
+        "university": "Mexico City Metropolitan University"
+    }
+}
